@@ -1,0 +1,7 @@
+node_modules
+dist
+cpp/civicflow_engine
+cpp/data/*.dat
+server_data/*.json
+.env
+.git
